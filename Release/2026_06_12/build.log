@@ -1,0 +1,32 @@
+[11:40:41] [STAGE] Start build project
+[11:40:41] [BUILD] Start build
+[11:40:41] [BUILD] Build finished
+[11:40:41] [BUILD] Wait 10 seconds for HEX/MAP
+[11:40:51] [STAGE] Locate HEX/MAP files
+[11:40:51] [HEX] C:/Users/Jacob/Music/21-Lx300/20260612_1139_Lx300_V100A_STD__修正Lx300的不斷電問題_Jacob_Release\Output\20260209-L300S2_SA282 V110_M051_faed.hex
+[11:40:51] [MAP] C:/Users/Jacob/Music/21-Lx300/20260612_1139_Lx300_V100A_STD__修正Lx300的不斷電問題_Jacob_Release\Output\20260209-L300S2_SA282 V110_M051_faed.map
+[11:40:51] [STAGE] Read version header
+[11:40:51] [VERSION] Lx300 V100A
+[11:40:51] [STAGE] Rename HEX and calculate checksum
+[11:40:51] [CHECKSUM] B251
+[11:40:51] [RELEASE] 20260612_1140_Lx300_V100A_STD_B251_修正Lx300的不斷電問題.hex
+[11:40:51] [STAGE] Analyze HEX/MAP usage
+[11:40:51] [MAP] Flash Used = 15884
+[11:40:51] [MAP] SRAM Used  = 1448
+[11:40:51] [MCU] Parse memory from uvprojx
+[11:40:51] [MCU] MCU        = Generic_M051_Series
+[11:40:51] [MCU] Flash size = 65536
+[11:40:51] [MCU] SRAM size  = 4096
+[11:40:51] [MCU] MCU = Generic_M051_Series
+[11:40:51] [FLASH] Used 15884/65536 (24.24%) Free 49652
+[11:40:51] [SRAM] Used 1448/4096 (35.35%) Free 2648
+[11:40:51] [STAGE] Generate release template
+[11:40:51] [RELEASE] Generate simple release info
+[11:40:51] [RELEASE] Simple release info saved : C:/Users/Jacob/Music/21-Lx300/20260612_1139_Lx300_V100A_STD__修正Lx300的不斷電問題_Jacob_Release\Release\2026_06_12\release_info.txt
+[11:40:51] [STAGE] Open release note editor
+[11:40:51] [RELEASE] Open Editor
+[11:41:43] [RELEASE] Releasenote saved
+[11:41:43] [STAGE] Editor closed
+[11:41:43] [STAGE] Start firmware flashing
+[11:41:43] [FLASH] Start
+[11:41:44] [STAGE] Flash process finished

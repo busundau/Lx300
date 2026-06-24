@@ -1,0 +1,121 @@
+
+---------------------------------
+Product Model : Lx300
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-25
+    Checksum : 908F
+    
+    MCU : Generic_M051_Series
+    
+    Flash Used : 15868 / 65536
+    Flash Free : 49668
+    Flash Usage : 24.21 %
+    
+    SRAM Used : 1456 / 4096
+    SRAM Free : 2640
+    SRAM Usage : 35.55 %
+    
+    Binary Size : 15868 bytes
+    
+    Build Time : 2026-05-25 10:51
+    HEX File : 20260525_1051_Lx300_V100A_STD_908F_去除贅code.hex
+    
+    Release Summary
+    - 去除贅code
+    
+    Change Log
+    001 去除贅code
+
+---------------------------------
+Product Model : Lx300
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-06-11
+    Checksum : 8B78
+    
+    MCU : Generic_M051_Series
+    
+    Flash Used : 15876 / 65536
+    Flash Free : 49660
+    Flash Usage : 24.22 %
+    
+    SRAM Used : 1456 / 4096
+    SRAM Free : 2640
+    SRAM Usage : 35.55 %
+    
+    Binary Size : 15876 bytes
+    
+    Build Time : 2026-06-11 10:06
+    HEX File : 20260611_1006_Lx300_V100A_STD_8B78_修正開發日期.hex
+    
+    Release Summary
+    - 修正開發日期
+    
+    Change Log
+    001 修正開發日期
+
+---------------------------------
+Product Model : Lx300
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-06-12
+    Checksum : B251
+    
+    MCU : Generic_M051_Series
+    
+    Flash Used : 15884 / 65536
+    Flash Free : 49652
+    Flash Usage : 24.24 %
+    
+    SRAM Used : 1448 / 4096
+    SRAM Free : 2648
+    SRAM Usage : 35.35 %
+    
+    Binary Size : 15884 bytes
+    
+    Build Time : 2026-06-12 11:40
+    HEX File : 20260612_1140_Lx300_V100A_STD_B251_修正Lx300的不斷電問題.hex
+    
+    Release Summary
+    - 修正Lx300的不斷電處理    
+    Change Log
+    001 修正Lx300的不斷電處理
+
+---------------------------------
+Product Model : Lx300
+Firmware Version : V100A
+Project Spec : STD
+
+Release Date : 2026-06-24
+Checksum : EE14
+
+MCU : Generic_M051_Series
+
+Flash Used : 16840 / 65536
+Flash Free : 48696
+Flash Usage : 25.70 %
+
+SRAM Used : 3096 / 4096
+SRAM Free : 1000
+SRAM Usage : 75.59 %
+
+Binary Size : 16840 bytes
+
+Build Time : 2026-06-24 10:17
+HEX File : 20260624_1018_Lx300_V100A_STD_EE14_導入log系統.hex
+
+Project Folder :
+C:/Users/Jacob/Music/1_備份完2顆/21-Lx300\20260624_1018_Lx300_V100A_STD_EE14_導入log系統
+
+Release HEX Path :
+C:/Users/Jacob/Music/1_備份完2顆/21-Lx300\20260624_1018_Lx300_V100A_STD_EE14_導入log系統\Release\2026_06_24\20260624_1018_Lx300_V100A_STD_EE14_導入log系統.hex
+
+Release Summary
+- 導入log系統
+
+Change Log
+001 導入log系統

@@ -1,0 +1,10 @@
+---------------------------------
+Product Model : Lx300
+Firmware Version : V100A
+Release Date : 2026-06-24
+Checksum : EE14
+MCU : Generic_M051_Series
+HEX File : 20260624_1018_Lx300_V100A_STD_EE14_導入log系統.hex
+
+Change Log
+001 導入log系統

@@ -1,0 +1,10 @@
+---------------------------------
+Product Model : Lx300
+Firmware Version : V100A
+Release Date : 2026-06-11
+Checksum : 8B78
+MCU : Generic_M051_Series
+HEX File : 20260611_1006_Lx300_V100A_STD_8B78_修正開發日期.hex
+
+Change Log
+001 修正開發日期

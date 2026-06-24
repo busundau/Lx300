@@ -1,0 +1,45 @@
+*** Using Compiler 'V5.06 update 6 (build 750)', folder: 'C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\Bin'
+Build target 'PTA-L300'
+Before Build - User command #1: del_bin_hex.bat
+
+C:\Users\Jacob\Music\21-Lx300\20260612_1139_Lx300_V100A_STD__修正Lx300的不斷電問題_Jacob_Release>del /Q .\Output\*.bin 
+
+C:\Users\Jacob\Music\21-Lx300\20260612_1139_Lx300_V100A_STD__修正Lx300的不斷電問題_Jacob_Release>del /Q .\Output\*.hex 
+creating preprocessor file for MotorLog.c...
+creating preprocessor file for PtsPta_main.c...
+creating preprocessor file for PtsPta_ISR.c...
+compiling MotorLog.c...
+compiling PtsPta_main.c...
+Source\PtsPta_main.c(313): warning:  #223-D: function "abs" declared implicitly
+      if(abs(curr - prev) < 5)
+Source\PtsPta_main.c(486): warning:  #223-D: function "enter_TMR1_IRQHandler" declared implicitly
+  			enter_TMR1_IRQHandler();
+Source\PtsPta_main.c(497): warning:  #223-D: function "motor_algorithm_HI" declared implicitly
+  				motor_algorithm_HI();
+Source\PtsPta_main.c(501): warning:  #223-D: function "motor_algorithm_LO" declared implicitly
+  				motor_algorithm_LO();
+Source\PtsPta_main.c(213): warning:  #177-D: variable "set_flag"  was declared but never referenced
+  	int set_flag = 0;
+Source\PtsPta_main.c(215): warning:  #177-D: variable "u8InChar"  was declared but never referenced
+  	uint8_t u8InChar = 0xff;
+Source\PtsPta_main.c(217): warning:  #550-D: variable "L_Ver"  was set but never used
+  	unsigned int L_Ver;
+Source\PtsPta_main.c: 7 warnings, 0 errors
+compiling PtsPta_ISR.c...
+Source\PtsPta_ISR.c(313): warning:  #177-D: variable "S_StartBtnDnCnt"  was declared but never referenced
+  	static unsigned int S_Count, S_1ms, S_StartBtnDnCnt, S_StartBtnUpCnt;
+Source\PtsPta_ISR.c(313): warning:  #177-D: variable "S_StartBtnUpCnt"  was declared but never referenced
+  	static unsigned int S_Count, S_1ms, S_StartBtnDnCnt, S_StartBtnUpCnt;
+Source\PtsPta_ISR.c(556): warning:  #14-D: extra text after expected end of preprocessing directive
+  				#ifdef jacob == 1
+Source\PtsPta_ISR.c(1137): warning:  #177-D: variable "S_DownKey"  was declared but never referenced
+  	static unsigned char S_DownKey, S_UPKey;
+Source\PtsPta_ISR.c(1137): warning:  #177-D: variable "S_UPKey"  was declared but never referenced
+  	static unsigned char S_DownKey, S_UPKey;
+Source\PtsPta_ISR.c: 5 warnings, 0 errors
+linking...
+Program Size: Code=14892 RO-data=528 RW-data=420 ZI-data=1036  
+FromELF: creating hex file...
+After Build - User command #1: fromelf --bin ".\Output\20260209-L300S2_SA282 V110_M051_faed.axf" --output ".\Output\20260209-L300S2_SA282 V110_M051_faed.bin"
+".\Output\20260209-L300S2_SA282 V110_M051_faed.axf" - 0 Error(s), 12 Warning(s).
+Build Time Elapsed:  00:00:01

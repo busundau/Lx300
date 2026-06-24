@@ -1,0 +1,10 @@
+---------------------------------
+Product Model : Lx300
+Firmware Version : V100A
+Release Date : 2026-06-12
+Checksum : B251
+MCU : Generic_M051_Series
+HEX File : 20260612_1140_Lx300_V100A_STD_B251_修正Lx300的不斷電問題.hex
+
+Change Log
+001 修正Lx300的不斷電問題
